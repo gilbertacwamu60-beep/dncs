@@ -1,0 +1,8 @@
+Name;NATASHA CHLOE 
+place;KALANGALA
+School;ISBAT UNIVERSITY
+Computer teacher;Janes 
+bestmovie;Black panter
+Best song ;star boy 
+best hairstyle;Pony tail
+hobbies;dancing 
